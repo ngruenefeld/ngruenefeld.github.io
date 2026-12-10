@@ -52,6 +52,7 @@ window.SITE = {
     "MaiNLP": `https://mainlp.github.io/`,
     "LMU Munich": `https://www.lmu.de/en/`,
     "Bertram Højer": `https://bertramhojer.github.io/`,
+    "Johannes Gabriel Sindlinger": `https://gsindlinger.github.io/`,
     "Philipp Mondorf": `https://pmmon.github.io/`,
     "Anna Rogers": `https://annargrs.github.io/`,
     "Stefan Heinrich": `https://stefanheinrich.net/`,
@@ -75,6 +76,7 @@ window.SITE = {
 
   /* ---------- News (newest first) ---------- */
   news: [
+    { date: `Dec 2026`, text: `New preprint — <a href="https://arxiv.org/abs/2612.15174">Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction</a> is out on arXiv.` },
     { date: `Nov 2026`, text: `I'll be giving an invited talk on explaining data influence by uncertainty reduction at the Mathematical Data Science group, University of Vienna.` },
     { date: `Nov 2026`, text: `I'll be giving a guest lecture on uncertainty in LLM reasoning in the MSc seminar <em>Reasoning in Large Language Models</em> at LMU Munich.` },
     { date: `Sep 2026`, text: `<a href="https://proceedings.mlr.press/v327/grunefeld26a.html">An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms</a> is now published in the Proceedings of the 1st Symposium on Probabilistic Machine Learning (PMLR 327).` },
@@ -96,9 +98,19 @@ window.SITE = {
   publications: [
     {
       year: `2026`,
-      title: `Tracing Uncertainty in Language Model “Reasoning”`,
-      authors: `<strong>Nils Grünefeld</strong>, Bertram Højer, Philipp Mondorf, Barbara Plank, Anna Rogers, Christian Hardmeier, Stefan Heinrich, Jes Frellsen`,
+      title: `Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction`,
+      authors: `Johannes Gabriel Sindlinger*, <strong>Nils Grünefeld</strong>*, Anna Rogers, Jes Frellsen, Christian Hardmeier`,
       venue: `Preprint, under review`,
+      links: [
+        { label: `arXiv`, url: `https://arxiv.org/abs/2612.15174` },
+        { label: `PDF`, url: `https://arxiv.org/pdf/2612.15174` }
+      ]
+    },
+    {
+      year: `2026`,
+      title: `Tracing Uncertainty in Language Model “Reasoning”`,
+      authors: `<strong>Nils Grünefeld</strong>*, Bertram Højer*, Philipp Mondorf, Barbara Plank, Anna Rogers, Christian Hardmeier, Stefan Heinrich, Jes Frellsen`,
+      venue: `FoGen Workshop, ICML 2026`,
       links: [
         { label: `arXiv`, url: `https://arxiv.org/abs/2605.07776` },
         { label: `PDF`, url: `https://arxiv.org/pdf/2605.07776` }
@@ -118,6 +130,7 @@ window.SITE = {
   ],
 
   // Small note shown under the "Publications" heading (HTML allowed; leave empty to hide).
+  pubsNote: `* Equal contribution.`,
   // pubsNote: `See also my <a href="https://arxiv.org/a/grunefeld_n_1">arXiv</a> and <a href="https://scholar.google.com/citations?user=sG390YIAAAAJ&hl=en&oi=ao">Google Scholar</a> profiles.`,
 
   /* ---------- Service ---------- */

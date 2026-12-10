@@ -16,8 +16,14 @@
 \colorlet{awesome}{awesome-navy}
 \setbool{acvSectionColorHighlight}{false}   % plain section titles
 \usepackage{needspace}                      % keep section headings with their first entry
+% The class starts every entry after the first in the same paragraph as the one
+% before it, which leaves a stray inter-word space at the start of the line and
+% shifts the entry slightly to the right. End the paragraph first; the 2mm
+% restores the gap to the entry above that the class's layout produced.
+\let\acvOrigEntry\cventry
+\renewcommand*{\cventry}{\ifhmode\unskip\par\vspace{-\parskip}\vspace{2mm}\fi\acvOrigEntry}
 \let\acvOrigSection\cvsection
-\renewcommand{\cvsection}[1]{\Needspace*{4cm}\acvOrigSection{#1}}
+\renewcommand{\cvsection}[1]{\Needspace*{3cm}\acvOrigSection{#1}}
 
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
@@ -214,7 +220,7 @@
         \item {Analyzed complex data sets using statistical methods and machine learning to extract insights, inform decisions, and develop data-driven products and solutions.}
         \item {Designed and implemented a standardized process for data science projects.}
         \item {Implemented a company-wide focus on explainability in machine learning solutions.}
-        \item {Designed and implemented machine learning solutions for major company clients, including text classification for \mbox{business product categorization} and time-series-based predictive maintenance modeling.}
+        \item {Designed and implemented machine learning solutions for major company clients, including text classification for business product \mbox{categorization} and time-series-based predictive maintenance modeling.}
       \end{cvitems}
     }
 \end{cventries}
